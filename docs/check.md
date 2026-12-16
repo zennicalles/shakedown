@@ -1,4 +1,4 @@
-# Agent money-safety check
+# Shakedown
 
 **Founding offer: $99 per agent, for the first 5 teams.**
 
