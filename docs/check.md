@@ -9,7 +9,7 @@ The same harness found bugs that are fixed in OpenAI Agents SDK 0.22.0 and Mastr
 ## What you get, within 48 hours
 
 1. **A crash test of your agent's real loop.** Your agent runs against fake backends that behave like Stripe and your email provider, while Shakedown injects the failures that cause duplicates: a timeout after the side effect, the same call delivered twice, a crash then resume, the whole job delivered again.
-2. **A report**: every action that can happen twice, under which failure, with the exact run that shows it.
+2. **A report**: every action that can happen twice, under which failure, with the exact run that shows it. [See a sample report](sample-report.md).
 3. **The fix**, as a pull request or a patch: idempotency keys on the actions at risk, sent through to your provider, keyed on the operation (the ticket, the order), never on text the model wrote.
 4. **A test that keeps it fixed**: the crash test added to your CI, so a later change can't bring the duplicate back.
 
