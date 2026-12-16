@@ -23,6 +23,6 @@ It's a founding price for the first 5 teams, in exchange for honest feedback on 
 
 ## Book it
 
-Message me on [LinkedIn](https://www.linkedin.com/in/alexskeggs/) or [X (@zennicalles)](https://x.com/zennicalles), or [open an issue titled "check"](https://github.com/zennicalles/shakedown/issues/new?title=check) and I'll reply within a day.
+Message me on [LinkedIn](https://www.linkedin.com/in/alexskeggs/) or [X (@zennicalles)](https://x.com/zennicalles), or [open an issue titled "check"](https://github.com/zennicalles/shakedown/issues/new?title=check) and I'll reply within a day. Once we have agreed the job, you can [pay US$99 here](https://buy.stripe.com/9B6aEW8vSdI0eK1dJf5ZC00).
 
 Want to try it yourself first? `npx agent-shakedown demo` runs a refund agent under every fault in 10 seconds, and `npx agent-shakedown scan -- <your MCP server command>` lists the tools that can repeat on a retry.
