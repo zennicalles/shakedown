@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shakedown: agent money-safety check</title>
+<meta name="description" content="A software testing service that finds where AI agents can refund, charge or email twice after a timeout or crash, and fixes it.">
+<style>
+:root{color-scheme:light dark}
+body{font:17px/1.6 system-ui,sans-serif;max-width:42rem;margin:0 auto;padding:2rem 1.25rem}
+h1{line-height:1.2;margin-bottom:.25rem}h2{margin-top:2rem}
+.price{font-size:1.25rem;font-weight:600}
+a.button{display:inline-block;border:2px solid currentColor;border-radius:.4rem;padding:.5rem 1rem;margin:0 .5rem .5rem 0;text-decoration:none;font-weight:600}
+footer{margin-top:3rem;font-size:.9rem;opacity:.75}
+</style>
+</head>
+<body>
+<h1>Agent money-safety check</h1>
+<p>A software testing service from Shakedown, for teams whose AI agents refund, charge, book or email people.</p>
+<p class="price">US$99 per agent, one-time. Founding price for the first 5 teams.</p>
+
+<h2>The problem</h2>
+<p>A tool call times out <em>after</em> it went through. The agent, the framework or the job queue retries, and the customer is refunded twice or emailed twice. In tests with deliberately naive tools on a real model, a crash and resume refunded twice in 22 of 28 runs, and a timed-out email was sent again in 25 of 28 (<a href="https://github.com/zennicalles/shakedown/blob/main/docs/results/haiku-5-5-2026-11-05.md">method and results</a>).</p>
+
+<h2>What you get, within 48 hours</h2>
+<ol>
+<li><strong>A crash test of your agent</strong> against simulated payment and email services: timeouts, repeated calls, crash and resume, and redelivered jobs.</li>
+<li><strong>A report</strong> of every action that can happen twice, with the run that shows it.</li>
+<li><strong>The fix</strong>, as a pull request or patch.</li>
+<li><strong>A test for your CI</strong>, so the duplicate cannot quietly come back.</li>
+</ol>
+
+<h2>What I need from you</h2>
+<p>Read access to the agent's code (or the tool-calling part) and 15 minutes to agree what "done" looks like. No production access and no customer data.</p>
+
+<h2>Book a check</h2>
+<p><a class="button" href="https://www.linkedin.com/in/alexskeggs/">Message on LinkedIn</a><a class="button" href="https://x.com/zennicalles">X: @zennicalles</a><a class="button" href="https://github.com/zennicalles/shakedown/issues/new?title=check">Open a GitHub issue</a></p>
+<p>I reply within a day. GitHub issues are public, so keep private details out of them.</p>
+
+<h2>The open-source tool</h2>
+<p>The testing harness is free: <a href="https://github.com/zennicalles/shakedown">github.com/zennicalles/shakedown</a>. It has found bugs since fixed in OpenAI Agents SDK 0.22.0, and one in Mastra fixed in 1.83.0 (the fix was merged the day before the report).</p>
+
+<footer>Shakedown is run by Alex Skeggs in the United Kingdom.</footer>
+</body>
+</html>
